@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "brand": "Hydro Peak",
+    "color": "Ocean Blue",
+    "price": 35,
+    "weight": "450g",
+    "capacity": "500ml",
+    "material": "Stainless Steel",
+    "lifespan": "10 years",
+    "is_insulated": true,
+    "supports_hot": true,
+    "supports_cold": true,
+    "image_url": "images/hydro-peak-blue.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "Alpine Flask",
+    "color": "Forest Green",
+    "price": 42,
+    "weight": "500g",
+    "capacity": "750ml",
+    "material": "Stainless Steel",
+    "lifespan": "12 years",
+    "is_insulated": true,
+    "supports_hot": true,
+    "supports_cold": true,
+    "image_url": "images/alpine-flask-green.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Urban Sip",
+    "color": "Matte Black",
+    "price": 25,
+    "weight": "350g",
+    "capacity": "1000ml",
+    "material": "BPA-Free Plastic",
+    "lifespan": "5 years",
+    "is_insulated": false,
+    "supports_hot": false,
+    "supports_cold": true,
+    "image_url": "images/urban-sip-black.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Titan Jug",
+    "color": "Steel Grey",
+    "price": 55,
+    "weight": "850g",
+    "capacity": "2000ml",
+    "material": "Titanium",
+    "lifespan": "15 years",
+    "is_insulated": true,
+    "supports_hot": true,
+    "supports_cold": true,
+    "image_url": "images/titan-jug-grey.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Lumina Glow",
+    "color": "Neon Pink",
+    "price": 30,
+    "weight": "400g",
+    "capacity": "600ml",
+    "material": "Borosilicate Glass",
+    "lifespan": "8 years",
+    "is_insulated": true,
+    "supports_hot": true,
+    "supports_cold": true,
+    "image_url": "images/lumina-glow-pink.jpg"
+  }
+]
